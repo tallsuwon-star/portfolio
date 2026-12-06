@@ -1,0 +1,12 @@
+# 비공개 메모와 AI 팀원 정의는 GitHub에 올리지 않는다
+private/
+.claude/agents/
+.claude/settings.local.json
+CLAUDE.local.md
+
+# 시스템·도구 파일
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.*
