@@ -462,6 +462,36 @@ body.gate-open{overflow:hidden}
  .ait-card:before{content:'';position:absolute;right:100%;top:36px;width:17px;height:1px;background:#66bbaa}
  .ait-top .ait-rules:after{display:none}
 }
+
+/* 모바일 비율 보정 */
+@media(max-width:620px){
+ .hero .work-main{display:block;min-height:0}
+ .hero .work-side{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:10px}
+ .hero .work-side strong,.hero .laptop-tour-caption{display:none}
+ .hero .work-side .side-row{margin:0;font-size:11.5px;padding:10px 4px;text-align:center;line-height:1.3;white-space:nowrap}
+ .hero .work-content{padding:16px}
+ .hero .work-panel{min-height:238px}
+ .hero .work-user strong{font-size:14px}
+ .hero .work-user small{font-size:11px}
+ .hero .work-subtitle{font-size:11px}
+ .hero .work-panel h3{font-size:17px}
+ .hero .work-panel p{font-size:13px;line-height:1.7}
+ .hero .work-setting{padding:12px;gap:10px}
+ .hero .work-setting strong{font-size:13px}
+ .hero .work-setting small,.hero .work-tip{font-size:11.5px}
+ .hero .work-pills span,.hero .laptop-steps span{font-size:11.5px}
+ .hero .work-panel .mini-metric span,.hero .work-split small{font-size:11.5px}
+ .hero .open-related{font-size:12px;padding-top:11px;padding-bottom:11px}
+ .hero .hero-note{font-size:11px}
+ #projects .project-meta em,#projects .project-meta span{font-size:11px}
+ #projects .card-body p{font-size:13px}
+ #projects .card-body div span{font-size:12px}
+ #projects .card-body div b{font-size:11px}
+ .about-scope,.about-person-caption span{font-size:12px}
+ .floating-chat .chat-fab{width:52px;height:52px;min-width:0;padding:0;justify-content:center}
+ .floating-chat .chat-fab>span:not(.chat-fab-icon){display:none}
+ .floating-chat .chat-widget{max-width:calc(100vw - 40px)}
+}
 </style>
 <script>if('scrollRestoration' in history)history.scrollRestoration='manual';if(location.hash)history.replaceState(null,'',location.pathname+location.search);</script></head><body>
 <div aria-labelledby="welcomeTitle" aria-modal="true" class="welcome-gate" id="welcomeGate" role="dialog">
