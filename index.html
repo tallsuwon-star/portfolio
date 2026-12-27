@@ -9,9 +9,15 @@
   window.track=function(name,data){
     try{if(window.umami&&typeof window.umami.track==='function'){var d=data||{};if(src)d.src=src;window.umami.track(name,d);}}catch(e){}
   };
+  var DASH='https://cloud.umami.is/analytics/eu/websites/'+SITE,hits=0,t0=0;
   document.addEventListener('click',function(e){
-    var a=e.target.closest&&e.target.closest('a[href^="mailto:"]');
-    if(a)window.track('contact_click',{where:a.closest('#chat')?'faq':'footer'});
+    var t=e.target,c=t.closest?t:t.parentElement;if(!c)return;
+    /* 숨은 진입: 소개 영상 3번 클릭 후 8초 안에 하단 이메일 버튼 1번 */
+    if(c.closest('#aboutVid')){var now=Date.now();if(hits===0||now-t0>8000){hits=0;t0=now}hits++;return}
+    var a=c.closest('a[href^="mailto:"]');if(!a)return;
+    if(a.closest('#contact')&&hits>=3&&Date.now()-t0<=8000){hits=0;e.preventDefault();window.open(DASH,'_blank','noopener');return}
+    if(a.closest('#contact'))hits=0;
+    window.track('contact_click',{where:a.closest('#chat')?'faq':'footer'});
   });
   if(location.hostname!==HOST)return;
   var sc=document.createElement('script');sc.defer=true;sc.src='https://cloud.umami.is/script.js';
