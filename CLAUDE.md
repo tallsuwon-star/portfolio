@@ -14,6 +14,7 @@ index.html            사이트 전체 (HTML + CSS + JS 한 파일). 영상·사
                       프로젝트 6개는 data 배열, FAQ 17개는 answers 배열, 역할별 체험은 access/labels/users에 있다.
                       방문 통계(Umami) 코드는 <head>의 /*ANALYTICS-START*/ ~ /*ANALYTICS-END*/ 사이에 있다.
                       OJT 공개용 4장은 <template id="ojtTpl">에 있다.
+ops/index.html        운영·서비스 기획 포트폴리오 (별도 페이지, 주소 /portfolio/ops/). 같은 Umami 사이트 ID를 쓰고 이벤트명은 ops- 로 시작한다.
 data/worklog.json     (현재 사이트에서 쓰지 않음) 예전 "요즘 하는 일" 섹션 데이터. 새 사이트에는 해당 섹션이 없다.
 assets/               현재 비어 있음. 영상·사진은 index.html에 내장돼 있다. (assets/README.md 참고)
 (비공개 자료는 이 저장소에 두지 않는다. ../career-private 저장소에 있다.)
